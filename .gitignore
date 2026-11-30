@@ -1,0 +1,4 @@
+# Ignore large working Ghidra project binaries (scripts & exported C are tracked)
+ghidra_work/
+*.tmp*
+*.log
